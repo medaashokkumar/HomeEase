@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HomeEase | Product case study</title>
+<style>
+    body {
+        margin: 0;
+        background: #f5f7fa;
+        color: #172b35;
+        font: 16px/1.65 system-ui
+    }
+
+    main {
+        max-width: 1000px;
+        margin: auto;
+        padding: 32px
+    }
+
+    header {
+        background: #123e3b;
+        color: white;
+        padding: 36px;
+        border-radius: 20px
+    }
+
+    h1 {
+        font-size: 42px;
+        margin: 0
+    }
+
+    h2 {
+        color: #12665c
+    }
+
+    section {
+        background: white;
+        padding: 26px;
+        margin: 20px 0;
+        border-radius: 14px
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px
+    }
+
+    td,
+    th {
+        padding: 10px;
+        border-bottom: 1px solid #dce5e5;
+        text-align: left
+    }
+
+    th {
+        background: #e7f3ef
+    }
+
+    input,
+    select,
+    button {
+        font: inherit;
+        padding: 9px;
+        border: 1px solid #bacac8;
+        border-radius: 8px
+    }
+
+    button {
+        background: #12665c;
+        color: white;
+        cursor: pointer
+    }
+
+    input[type=number] {
+        width: 75px
+    }
+
+    small {
+        color: #52676b
+    }
+
+    header small {
+        color: #cce5df
+    }
+
+    .phone {
+        max-width: 340px;
+        margin: auto;
+        border: 8px solid #193d3a;
+        border-radius: 30px;
+        padding: 20px;
+        min-height: 420px;
+        background: #f8fbfa
+    }
+
+    .phone button {
+        width: 100%;
+        margin: 8px 0
+    }
+
+    .tile {
+        background: white;
+        border: 1px solid #dce5e5;
+        padding: 14px;
+        border-radius: 12px;
+        margin: 12px 0
+    }
+
+    nav a {
+        color: #12665c;
+        margin-right: 16px
+    }
+
+    a {
+        color: #12665c
+    }
+
+    .scroll {
+        overflow: auto
+    }
+
+    @media(max-width:600px) {
+        main {
+            padding: 12px
+        }
+
+        section {
+            padding: 15px
+        }
+
+        h1 {
+            font-size: 32px
+        }
+    }
+</style>
+<main>
+    <header><small>PRODUCT MANAGEMENT • INDEPENDENT CONCEPT • DEC 2026</small>
+        <h1>HomeEase</h1>
+        <p>Making home service bookings predictable, trustworthy and repeatable.</p><small>Reference platform: Urban
+            Company · India · Concept, not affiliated with the company</small>
+    </header>
+    <section>
+        <nav><a href="#research">Research</a><a href="#journey">Journey</a><a href="#rice">RICE</a><a
+                href="#prd">PRD</a><a href="#prototype">Prototype</a><a href="#metrics">Metrics</a></nav>
+        <p><b>Evidence status:</b> No primary research or platform analytics have been collected. All pain points,
+            personas, numerical inputs and targets are hypotheses or planning assumptions, not observed results. No live
+            competitor audit was performed.</p>
+        <h2>01 / Product strategy</h2>
+        <p>Customers hiring a professional for cleaning, plumbing or appliance repair need confidence that the price,
+            arrival time and service outcome will match expectations. The proposed strategy is to make the booking
+            promise reliable before investing in loyalty incentives.</p>
+        <p><b>Scope:</b> Mobile customer experience, initially scheduled AC servicing in Hyderabad; later expand to
+            other categories. Reference: <a href="https://www.urbancompany.com/">Urban Company</a>. Benchmark
+            candidates: <a href="https://www.nobroker.in/">NoBroker</a> and local providers. Audit identical service,
+            location and time on each: availability, price disclosure, cancellation terms, support and rebooking. Record
+            screenshots and dates; no feature claims are made here.</p>
+    </section>
+    <section id="research">
+        <h2>02 / Research plan</h2>
+        <p>Recruit 30–50 survey respondents and 6–8 interviewees who booked or attempted a home service in the last 90
+            days. Include successful, abandoned and cancelled bookings; recruit renters, homeowners and working
+            professionals. Obtain consent, anonymize responses and avoid collecting addresses or payment details.
+            Convenience sampling is directional, not representative.</p>
+        <h3>Survey questionnaire</h3>
+        <ol>
+            <li>Which service did you last attempt to book? When?</li>
+            <li>Which platform or offline provider did you use?</li>
+            <li>Did you complete, abandon or cancel the booking?</li>
+            <li>How easy was finding a suitable slot? (1–5)</li>
+            <li>Was the total price clear before confirmation? (Yes/No/Unsure)</li>
+            <li>Did the professional arrive within the promised window? (Yes/No/Not applicable)</li>
+            <li>Was your booking cancelled? By whom?</li>
+            <li>Rate service quality (1–5 or N/A).</li>
+            <li>Did you need support? Was the issue resolved?</li>
+            <li>Would you book again? Why or why not?</li>
+            <li>Rank your top two issues: availability, price, cancellation, quality, support, other.</li>
+        </ol>
+        <h3>Interview guide (20 minutes)</h3>
+        <p>Walk me through your last booking. What triggered it? What alternatives did you consider? Where did you
+            hesitate? What happened after confirmation? What did you do when something went wrong? What would make you
+            return? Ask for concrete examples rather than leading participants toward proposed features.</p>
+        <h3>Analysis method</h3>
+        <p>Code responses by stage and issue; count unique participants per theme and report denominator, severity and
+            supporting anonymized quotes. Compare abandoned vs completed bookings. Validate each hypothesis below
+            against actual evidence; retain contradictory findings. No participant quotes are fabricated.</p>
+        <table>
+            <tr>
+                <th>Hypothesis</th>
+                <th>Evidence to collect</th>
+            </tr>
+            <tr>
+                <td>Slot uncertainty causes abandonment</td>
+                <td>Slot-stage exits and interview accounts</td>
+            </tr>
+            <tr>
+                <td>Provider cancellations undermine trust</td>
+                <td>Cancellation reason and replacement success</td>
+            </tr>
+            <tr>
+                <td>Unexpected charges reduce satisfaction</td>
+                <td>Quoted vs final price, complaints</td>
+            </tr>
+            <tr>
+                <td>Inconsistent quality reduces repeat use</td>
+                <td>Ratings, rework and repeat cohort data</td>
+            </tr>
+        </table>
+    </section>
+    <section id="journey">
+        <h2>03 / Proto-personas & journey</h2>
+        <p>Hypothetical archetypes to validate, not interviewed individuals.</p>
+        <div class="tile"><b>Ananya · time-constrained professional</b><br>Needs a reliable evening slot; fears waiting
+            or missing work. Values accurate arrival updates.</div>
+        <div class="tile"><b>Ravi · budget-conscious renter</b><br>Needs transparent repair pricing and approval before
+            extras. Fears hidden charges.</div>
+        <div class="tile"><b>Meera · household manager</b><br>Needs consistent quality and easy access to a trusted
+            professional. Fears repeat service failures.</div>
+        <div class="scroll">
+            <table>
+                <tr>
+                    <th>Stage</th>
+                    <th>Goal / emotion hypothesis</th>
+                    <th>Friction</th>
+                    <th>Opportunity</th>
+                </tr>
+                <tr>
+                    <td>Discover</td>
+                    <td>Find trusted help / hopeful</td>
+                    <td>Unclear scope</td>
+                    <td>Service checklist</td>
+                </tr>
+                <tr>
+                    <td>Select</td>
+                    <td>Compare / uncertain</td>
+                    <td>Price ambiguity</td>
+                    <td>Itemized quote</td>
+                </tr>
+                <tr>
+                    <td>Schedule</td>
+                    <td>Choose time / frustrated</td>
+                    <td>Unavailable slots</td>
+                    <td>Live availability</td>
+                </tr>
+                <tr>
+                    <td>Wait</td>
+                    <td>Plan day / anxious</td>
+                    <td>Delay or cancellation</td>
+                    <td>ETA and replacement</td>
+                </tr>
+                <tr>
+                    <td>Service</td>
+                    <td>Get work done / cautious</td>
+                    <td>Quality variation</td>
+                    <td>Checklist and extra approval</td>
+                </tr>
+                <tr>
+                    <td>Aftercare</td>
+                    <td>Resolve / relieved or upset</td>
+                    <td>Support friction</td>
+                    <td>Issue resolution and rebook</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+    <section id="rice">
+        <h2>04 / RICE prioritization</h2>
+        <p>Editable assumptions: reach = unique customers affected per quarter; impact = 0.25, 0.5, 1, 2 or 3;
+            confidence = 0–100%; effort = person-months. Score = reach × impact × confidence / effort. Confidence is
+            deliberately low pending evidence.</p>
+        <div class="scroll">
+            <table id="riceTable">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Reach</th>
+                        <th>Impact</th>
+                        <th>Conf. %</th>
+                        <th>Effort</th>
+                        <th>Score</th>
+                        <th>Rank</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <p>Initial recommendation: transparent quote and live slots first; recovery next. Rebooking is a follow-on after
+            reliability improves. Safety, payment integrity and mandatory disclosures are non-negotiable regardless of
+            RICE.</p>
+    </section>
+    <section id="prd">
+        <h2>05 / Product requirements document</h2>
+        <p><b>Owner:</b> Product manager (concept) · <b>Status:</b> Draft for discovery · <b>Goal:</b> Increase
+            completed bookings without worsening service quality or provider experience.</p>
+        <h3>MVP requirements and acceptance criteria</h3>
+        <table>
+            <tr>
+                <th>ID / user story</th>
+                <th>Acceptance criteria</th>
+            </tr>
+            <tr>
+                <td>P0-1 As a customer I want an itemized quote.</td>
+                <td>Show service fee, tax and total before confirmation; extras require explicit approval; no silent
+                    price changes.</td>
+            </tr>
+            <tr>
+                <td>P0-2 I want an available slot.</td>
+                <td>Show only capacity-backed slots; reserve for 5 minutes during checkout; expired or conflicting slots
+                    trigger refresh without duplicate payment.</td>
+            </tr>
+            <tr>
+                <td>P0-3 I want recovery if cancelled.</td>
+                <td>Notify customer; offer available replacement at original agreed price or refund; no automatic
+                    reassignment without consent.</td>
+            </tr>
+            <tr>
+                <td>P1-1 I want arrival updates.</td>
+                <td>Show last updated time and arrival window; stale ETA marked unavailable; provide support link.</td>
+            </tr>
+            <tr>
+                <td>P1-2 I want to book again.</td>
+                <td>Prefill service and saved address with consent; reconfirm price and slot; never promise same
+                    provider unless available.</td>
+            </tr>
+            <tr>
+                <td>P1-3 I want to report quality issues.</td>
+                <td>Issue category, optional photo, ticket ID and status; route urgent safety concerns to human support.
+                </td>
+            </tr>
+        </table>
+        <h3>Dependencies and constraints</h3>
+        <p>Provider capacity feed, atomic slot holds, payment idempotency, notification delivery, refund reconciliation
+            and support staffing. Restrict address access to assigned professionals; protect payment and location data.
+            Accessible labels, keyboard navigation, readable contrast and clear error states. Out of scope:
+            subscriptions, provider payroll and automated quality judgments.</p>
+        <h3>Rollout</h3>
+        <p>Weeks 1–2 discovery and baseline; 3–4 prototype and five usability tests; 5–8 MVP engineering and QA; 9–10
+            pilot and evaluation. Indicative only; confirm staffing and provider capacity. Stop rollout for duplicate
+            charges, serious safety incidents or material deterioration in provider cancellations. Test payment failure,
+            slot expiry, offline retry and refund state.</p>
+    </section>
+    <section id="prototype">
+        <h2>06 / Clickable booking concept</h2>
+        <p>Try the normal booking path, cancellation recovery or rebooking. This is a local simulation; no payments or
+            actual services are booked.</p>
+        <div class="phone" id="phone"></div><button onclick="show(0)">Restart demo</button>
+    </section>
+    <section id="metrics">
+        <h2>07 / Success metrics & experiment</h2>
+        <p>Illustrative targets for a pilot, not measured baseline or achieved impact.</p>
+        <table>
+            <tr>
+                <th>Metric / definition</th>
+                <th>Assumed baseline → target</th>
+            </tr>
+            <tr>
+                <td>Booking conversion: confirmed / unique checkout starters</td>
+                <td>45% → 55%</td>
+            </tr>
+            <tr>
+                <td>Provider cancellation: provider-cancelled / confirmed bookings</td>
+                <td>12% → 8%</td>
+            </tr>
+            <tr>
+                <td>30-day repeat: first-time completers with another completion within 30 days / eligible first-time
+                    completers</td>
+                <td>20% → 26%</td>
+            </tr>
+            <tr>
+                <td>90-day retention: first-time completers with a completion in days 61–90 / eligible cohort</td>
+                <td>15% → 20%</td>
+            </tr>
+            <tr>
+                <td>On-time arrival: arrivals within promised window / arrived bookings</td>
+                <td>75% → 85%</td>
+            </tr>
+            <tr>
+                <td>CSAT: ratings 4–5 / survey responses</td>
+                <td>80% → 88%</td>
+            </tr>
+        </table>
+        <p><b>North star:</b> successfully completed bookings per monthly active customer. Guardrails: refund latency,
+            complaints per 100 completions, provider utilization, contribution margin and survey response rate.</p>
+        <p>Instrument checkout_started, quote_viewed, slot_selected, booking_confirmed, booking_cancelled
+            (actor/reason), provider_arrived, service_completed, issue_reported and rating_submitted. Include
+            pseudonymous user ID, booking ID, timestamp, category, city and experiment variant. Deduplicate by event ID.
+        </p>
+        <p>Randomize eligible users into control and treatment for quote/slot UX; use capacity-separated clusters if
+            supply interference is material. Pre-register conversion as primary, 5% significance and 80% power;
+            calculate sample size from measured baseline and minimum detectable effect. Run across full weekly cycles,
+            monitor guardrails, and wait for mature 30/90-day cohorts. Do not claim causality from before/after
+            comparisons alone.</p>
+        <h3>Portfolio summary</h3>
+        <p>Designed a research-led product concept for home services, including customer journey mapping, RICE
+            prioritization, MVP requirements, an interactive booking prototype and a cohort-based measurement plan.
+            Research validation and live implementation remain pending.</p>
+    </section>
+</main>
+<script>const features = [['Transparent quote', 8000, 2, 60, 2], ['Live slots', 10000, 2, 60, 4], ['Cancellation recovery', 4000, 3, 50, 4], ['Arrival updates', 6000, 1, 50, 3], ['One-tap rebook', 3000, 1, 40, 2], ['Quality issue flow', 2000, 2, 50, 3]]; let tbody = document.querySelector('#riceTable tbody'); features.forEach((f, i) => { let tr = document.createElement('tr'); tr.innerHTML = '<td>' + f[0] + '</td>' + f.slice(1).map((v, j) => `<td><input aria-label="${f[0]} ${['reach', 'impact', 'confidence', 'effort'][j]}" type="number" min="${j === 3 ? 0.1 : 0}" step="any" value="${v}"></td>`).join('') + '<td></td><td></td>'; tbody.append(tr) }); function calc() { let rows = [...tbody.rows], scores = rows.map(r => { let [a, b, c, d] = [...r.querySelectorAll('input')].map(x => +x.value); return a >= 0 && b >= 0 && b <= 3 && c >= 0 && c <= 100 && d > 0 ? a * b * c / 100 / d : NaN }); rows.forEach((r, i) => { r.cells[5].textContent = Number.isFinite(scores[i]) ? scores[i].toFixed(0) : 'Invalid'; r.cells[6].textContent = Number.isFinite(scores[i]) ? 1 + scores.filter(x => x > scores[i]).length : '—' }) } tbody.oninput = calc; calc(); let slot = 'Tomorrow, 10–12 AM'; let phone = document.querySelector('#phone'); function show(n) { let b = (t, k) => `<button onclick="show(${k})">${t}</button>`; let screens = [`<small>HOME EASE / Hyderabad</small><h2>What needs fixing?</h2><div class="tile">AC service<br><b>₹699</b> · 60 min</div>${b('View service', 1)}`, `<small>01 / SERVICE</small><h2>AC standard service</h2><div class="tile">Inspection, filter cleaning and performance check.<br>Repairs and parts excluded.</div><div class="tile">Service ₹699 · tax included<br><b>Total ₹699</b><br>Extras only with approval.</div>${b('Choose slot', 2)}`, `<small>02 / SCHEDULE</small><h2>Choose your slot</h2><label>Available windows<br><select onchange="slot=this.value"><option>Tomorrow, 10–12 AM</option><option>Tomorrow, 4–6 PM</option></select></label><div class="tile">Slot held for 5 minutes in production.</div>${b('Review booking', 3)}`, `<small>03 / REVIEW</small><h2>Confirm your booking</h2><div class="tile">AC standard service<br>${slot}<br>Demo address · Hyderabad<br><b>₹699 total</b></div>${b('Confirm demo booking', 4)}${b('Change slot', 2)}`, `<small>BOOKING HE-1024</small><h2>You're booked!</h2><div class="tile">Arrival window: ${slot}<br>Professional assignment pending</div>${b('Simulate provider cancellation', 5)}${b('Simulate service completion', 6)}`, `<small>BOOKING UPDATE</small><h2>We need to reschedule</h2><p>Your professional is unavailable.</p><div class="tile">Replacement: next day, 2–4 PM<br>Same price ₹699</div><button onclick="slot='Next day, 2–4 PM';show(4)">Accept replacement</button>${b('Request refund', 7)}`, `<small>COMPLETED</small><h2>How was your service?</h2><label>Rating <select><option>5 – Excellent</option><option>4 – Good</option><option>3 – Average</option><option>2 – Poor</option><option>1 – Very poor</option></select></label>${b('Book again', 2)}${b('Report an issue', 8)}`, `<h2>Refund requested</h2><p>Demo ticket RF-1024. Actual refund timing depends on payment method.</p>${b('Return home', 0)}`, `<h2>Report an issue</h2><label>Issue <select><option>Service quality</option><option>Unexpected charge</option><option>Other</option></select></label>${b('Submit demo ticket', 9)}`, `<h2>Issue received</h2><p>Demo ticket QA-1024. Support review pending.</p>${b('Return home', 0)}`]; phone.innerHTML = screens[n] } show(0)</script>
+
+</html>
